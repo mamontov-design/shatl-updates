@@ -1,0 +1,269 @@
+<!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires updating signatures in appcasts that reference this file! This will involve re-running generate_appcast or sign_update.
+-->
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shatl 1.0.7 — Pulsar</title>
+  <style>
+    :root { color-scheme: light dark; }
+    body { max-width: 45rem; margin: 0 auto; padding: 0.5rem 1rem 1.5rem; font: 1rem/1.5 -apple-system, BlinkMacSystemFont, sans-serif; }
+    h1, h2 { line-height: 1.2; }
+    h1 { font-size: 1.65rem; }
+    h2 { font-size: 1.25rem; margin-top: 1.6em; }
+    ul { padding-inline-start: 1.25em; }
+    li { margin-block: 0.6em; }
+    hr { margin: 2rem 0; border: 0; border-top: 1px solid currentColor; opacity: 0.25; }
+  </style>
+</head>
+<body>
+<p lang="ru">Текст на русском снизу</p>
+<div lang="en">
+  <h1>Shatl 1.0.7: Pulsar</h1>
+  <p><strong>Important!</strong> Versions of Shatl before Pulsar may have left hidden <code>.parts</code> files in your download folders. These files can take up disk space even after you remove a download from the list.</p>
+  <p>If your download list in Shatl is empty and no other torrent clients use these folders, please open them in Finder and press <strong>⌘ + ⇧ + . (period)</strong> to show hidden files. Move any leftover <code>.parts</code> files to the Trash. Press the same keys again to restore your previous Finder view.</p>
+  <p>In Pulsar, when you remove a download from the list, Shatl automatically removes its <code>.parts</code> file whenever it’s safe to do so.</p>
+
+  <h2>Behavior</h2>
+  <ul>
+    <li>The new Behavior section in Settings lets you set your preferences once for every stage of a download, from the moment you add it until it finishes.</li>
+    <li>If you choose settings for a download that differ from your defaults, a Behavior icon appears on its card. Click it to see which settings you changed and how they affect that download.</li>
+    <li>To keep original .torrent files from piling up on your Mac, you can have Shatl move them to the Trash or delete them permanently after adding each download.</li>
+    <li>If you usually stop sharing files once they’ve finished downloading, you can now turn off seeding after completion in Settings. You won’t have to make that choice every time you add a download.</li>
+    <li>Changed your mind about seeding? You can turn it on or off for one or more unfinished downloads from the shortcut menu.</li>
+    <li>Let Shatl keep your list tidy. It can automatically remove cards for completed downloads while keeping the downloaded files on disk.</li>
+    <li>If you leave your Mac downloading files overnight, you can now keep it awake while it downloads or checks files. The display can still turn off.</li>
+    <li>Shatl can quit automatically when all downloads finish. If the main window is open, a 10-second countdown gives you time to change your mind. Move the pointer over “Stay in the app” to pause the countdown, or click the button to cancel it. The next time you open Shatl, you’ll see when and why it quit.</li>
+  </ul>
+
+  <h2>Automatic Queue Management · Beta</h2>
+  <p>Imagine adding 15 downloads and letting five run at a time. The first five happen to be slow, while some of the ten waiting in line could finish in just a few minutes. With a fixed queue, they’d have to wait for a spot to open up.</p>
+  <p>Automatic queue management helps solve this problem. Shatl periodically checks how fast the waiting downloads can run and adjusts the queue as it goes. If a waiting download could finish noticeably sooner than an active one, it takes that spot and the slower download goes back into the queue.</p>
+  <p>The goal is to get more files ready for you in less time. Turn on automatic queue management, choose how many downloads can run at once, and Shatl takes care of the rest.</p>
+  <ul>
+    <li>When you add a lot of downloads at once, you can reduce the load on your Mac by letting 1, 5, 10, or 15 downloads run at a time.</li>
+    <li>Shatl decides which downloads to run based on their speed, estimated time remaining, and how long they’ve been waiting.</li>
+    <li>To measure the speed of waiting downloads, Shatl briefly starts them in addition to the number you chose.</li>
+    <li>Downloads that are almost done get a chance to finish without unnecessary interruptions.</li>
+    <li>When a spot opens up, time spent waiting counts toward priority, so slower downloads get a turn too.</li>
+    <li>If you set a download speed limit or switch performance modes, Shatl takes the new conditions into account when comparing downloads.</li>
+    <li>Your queue is saved between launches, so you don’t have to set it up again.</li>
+    <li>Queued downloads show the status “Waiting…”. A magnifying glass appears on the status badge while Shatl checks a waiting download’s speed.</li>
+  </ul>
+
+  <h2>Download and Upload Speeds</h2>
+  <ul>
+    <li>Leave enough bandwidth for video calls, streaming, and other tasks by setting separate download and upload speed limits. Choose 2, 5, 10, or 15 MB/s.</li>
+    <li>Your limits stay in place when you switch between Halo, Orbit, and Nova, so you only need to set them once.</li>
+    <li>Keep an eye on total download and upload speeds without opening the main window. Choose to show them on the Shatl icon in the Dock or in the macOS menu bar.</li>
+    <li>From the menu bar, you can start or stop all downloads, open the main window, go to Settings, or quit Shatl.</li>
+    <li>It’s easier to tell download speeds apart at a glance. There are now four levels, from a tortoise to a hare. The faster the download, the hotter the color, from gold to red. See Display in Settings for the speed each icon and color represents.</li>
+  </ul>
+
+  <h2>Sequential Downloading</h2>
+  <ul>
+    <li>You can now give priority to pieces near the beginning of a file. This may let you start watching a video before it finishes downloading, depending on the file format and your player.</li>
+    <li>If a torrent contains a single file, you can open it right from the card while it’s downloading sequentially, without looking for it in Finder.</li>
+    <li>Turn on sequential downloading for all new downloads or choose it when adding an individual download. Shatl remembers your choice between launches.</li>
+  </ul>
+
+  <h2>Adding Downloads</h2>
+  <ul>
+    <li>The Add window is easier to navigate. The folder and download name are together in one group, with behavior settings in another.</li>
+    <li>New indicators call out settings that can remove the original .torrent file or the download card. You can see what will happen before you start downloading.</li>
+    <li>Adding several downloads to the same folder? Choose the folder and click Make Default to apply it to all remaining downloads in the window.</li>
+    <li>Free space checks now account for downloads waiting in the queue on the same disk. You can find out about a potential shortage before you start downloading.</li>
+    <li>After typing an alias, press Return to start the download without reaching for the mouse.</li>
+    <li>When you drag in several files or magnet links, Shatl keeps them in their original order and skips duplicates.</li>
+    <li>If only some downloads can be saved when you close the Add window or quit Shatl, the others stay in the window with your file selections and settings intact. You won’t have to start over.</li>
+    <li>Improved support for BitTorrent v2 magnet links lets you save prepared downloads to the list and resume them after restarting Shatl.</li>
+    <li>If a magnet link includes peer addresses, Shatl uses them again when you restart the download. This can help you find peers for rare torrents.</li>
+  </ul>
+
+  <h2>Download List</h2>
+  <ul>
+    <li>A new status panel at the bottom of the main window shows when speed limits, sleep prevention, or automatic quit are in effect. Click an indicator to learn which setting is active and what it does.</li>
+    <li>Scrolling is more responsive. With six or more active downloads, Shatl adjusts how often the numbers on cards update based on how fast you scroll.</li>
+    <li>When you stop scrolling, cards catch up with the latest values gradually. Cards outside the visible area update without animations to reduce the load on your Mac.</li>
+    <li>Time estimates are steadier. Brief changes in speed are less likely to make the estimated time remaining jump.</li>
+    <li>The progress bar and status badges have a new look. The bar now matches the percentage shown on the badge.</li>
+    <li>Buttons on cards with errors adapt to the width of the window, keeping all actions within reach even in a narrow window.</li>
+    <li>The list shifts less when you remove the last few cards or when total speeds and the status panel appear or disappear.</li>
+    <li>Group commands now account for changes to individual downloads. For example, if one selected download finishes just as you stop the others, it won’t start seeding as a result.</li>
+  </ul>
+
+  <h2>Saving and Restoring Downloads</h2>
+  <ul>
+    <li>Shatl saves progress more reliably when you stop a download. Stopped downloads stay stopped after you restart the app, ready to resume when you choose.</li>
+    <li>When you open Shatl, stopped downloads and completed downloads that aren’t seeding load directly from the saved list. Skipping peer connections for these downloads reduces the load on your Mac when the list is long.</li>
+    <li>Shatl now saves the progress of completed downloads more reliably while they’re still seeding. This helps avoid unnecessary file checks after a restart.</li>
+    <li>When seeding resumes, checking the files you’ve already downloaded doesn’t take up a download slot. Other downloads can keep running during the check.</li>
+    <li>When you change the destination folder, Shatl checks the files already there to determine how much is left to download.</li>
+    <li>If another folder with the same name has replaced the one you chose, Shatl may ask you to select it again. This helps keep files from ending up in the wrong place.</li>
+    <li>If you disconnect an external drive, error messages help you tell whether the folder or the drive itself is unavailable.</li>
+    <li>If there isn’t enough space to save the download list, Shatl tells you which disk needs more room.</li>
+    <li>If Shatl can’t confirm that your changes were saved, you can check the list again. Actions that already succeeded won’t run twice.</li>
+    <li>Fixed an issue that could make you reopen .torrent files you’d opened in Finder while Shatl was restarting.</li>
+  </ul>
+
+  <h2>Removing Downloads and Deleting Files</h2>
+  <ul>
+    <li>When you delete a download along with its files, Shatl checks whether other downloads need those files. Shared files stay on disk.</li>
+    <li>Other files in the download folder are better protected, including when you delete several downloads at once.</li>
+    <li>A separate warning appears before files are permanently deleted. If you press Return by accident, the deletion is canceled. You can also cancel with Escape.</li>
+    <li>If only some files could be deleted, Shatl explains what may still be on disk and why.</li>
+    <li>Improved folder cleanup saves you the trouble of removing folders that contain only hidden Finder files.</li>
+    <li>Before automatically deleting an original .torrent file, Shatl checks whether another download needs it.</li>
+    <li>If Shatl can’t delete an original .torrent file, it explains why and what you can do. The download you added stays in the list.</li>
+    <li>If several errors occur during deletion, you can read each warning separately. Automatic quit waits until you’ve reviewed them.</li>
+  </ul>
+
+  <h2>Appearance and Interface</h2>
+  <ul>
+    <li>Shatl has a new app icon.</li>
+    <li>The redesigned logomark and wordmark both use Square Bot Sans.</li>
+    <li>The wordmark has a new animation. A wave occasionally sweeps across the letters, changing their width, weight, and color.</li>
+    <li>The letter “a” and the star in the logomark now change shape smoothly.</li>
+    <li>The speedometers for the Halo, Orbit, and Nova performance modes have a new look.</li>
+    <li>Info popovers now share a consistent design. You can now read about each setting and the effect of turning it on right next to the control.</li>
+    <li>The introduction to Shatl is shorter and features a new welcome illustration.</li>
+    <li>Fixed the appearance of several icons on macOS 26.</li>
+    <li>When you set speed limits, VoiceOver now reads the selected value along with its units.</li>
+    <li>Clearer error messages, tips, and notifications in all seven languages make it easier to understand what happened and what you can do next.</li>
+  </ul>
+
+  <h2>Privacy and Project Support</h2>
+  <ul>
+    <li><strong>Shatl no longer collects launch statistics.</strong> Your support showed that Shatl has found its audience. If you opted in to sharing launch statistics, thank you!</li>
+    <li>When you update, Shatl automatically removes the old statistics settings and reporting data stored on your Mac.</li>
+    <li>The first time you open Shatl after updating, a short message explains how peers share files.</li>
+    <li>You can now support the author and the continued development of Shatl in the About section.</li>
+  </ul>
+</div>
+<hr>
+<div lang="ru">
+  <h1>Shatl 1.0.7 — Pulsar</h1>
+  <p><strong>Важно!</strong> Версии Shatl до Pulsar могли оставлять в папках загрузки скрытые служебные файлы с расширением <code>.parts</code>. Они могут занимать место на диске даже после удаления загрузок из списка.</p>
+  <p>Если список загрузок в Shatl пуст и другие торрент-клиенты не используют эти папки, пожалуйста, откройте их в Finder и нажмите <strong>⌘ + ⇧ + . (точка)</strong>, чтобы увидеть скрытые файлы. Переместите оставшиеся <code>.parts</code>-файлы в Корзину. Повторное нажатие сочетания вернёт прежний режим отображения.</p>
+  <p>В Pulsar при удалении загрузки из списка приложение самостоятельно убирает её служебный файл, если это безопасно.</p>
+
+  <h2>Поведение</h2>
+  <ul>
+    <li>В Настройках появился новый раздел «Поведение». Настройте привычный порядок работы с загрузками один раз — от добавления до завершения скачивания.</li>
+    <li>Если для отдельной загрузки вы выбрали настройки, отличающиеся от общих, на её карточке появится значок «Поведение». Нажмите на него, чтобы узнать, какие настройки изменены и как они повлияют на загрузку.</li>
+    <li>Чтобы исходные .torrent-файлы не копились на диске, после добавления загрузки приложение может автоматически перемещать их в Корзину или удалять безвозвратно.</li>
+    <li>Если вы обычно скачиваете файлы для себя и не планируете продолжать раздачу после скачивания, теперь достаточно один раз отключить её в Настройках. Выбирать это при каждом добавлении больше не придётся.</li>
+    <li>Передумали раздавать файлы или, наоборот, решили помочь другим участникам раздачи? Изменить решение можно в контекстном меню одной или сразу нескольких незавершённых загрузок.</li>
+    <li>Поддерживать порядок в списке загрузок теперь можно поручить приложению. Карточки завершённых загрузок будут исчезать автоматически, а скачанные файлы останутся на диске.</li>
+    <li>Если вы оставляете Mac скачивать файлы на ночь, теперь можно запретить ему автоматически переходить в сон, пока идёт скачивание или проверка файлов. Экран при этом по-прежнему может гаснуть.</li>
+    <li>После завершения всех загрузок Shatl может автоматически закрыться. Если главное окно открыто, перед выходом начнётся десятисекундный обратный отсчёт. Наведите курсор на кнопку «Остаться в приложении», чтобы приостановить отсчёт, или нажмите её, чтобы отменить выход. При следующем запуске Shatl напомнит, когда и почему приложение закрылось.</li>
+  </ul>
+
+  <h2>Автоматическое управление очередью · Бета</h2>
+  <p>Представьте, что вы добавили 15 загрузок и разрешили скачивать одновременно только пять. В первой пятёрке оказались медленные раздачи, а среди десяти ожидающих есть те, которые могли бы скачаться за несколько минут. Пока первые пять не освободят место, остальные будут ждать.</p>
+  <p>Автоматическое управление очередью помогает решить эту проблему. Shatl периодически проверяет ожидающие загрузки и прямо во время скачивания меняет их очерёдность. Если одна из них может завершиться заметно раньше активной, она занимает её место, а более медленная возвращается в очередь.</p>
+  <p>Цель — помочь вам получить как можно больше готовых файлов за меньшее время. Достаточно один раз включить автоматическое управление очередью и выбрать количество одновременных загрузок. Дальше приложение всё сделает самостоятельно.</p>
+  <ul>
+    <li>Если вы добавляете сразу много загрузок, теперь можно ограничить количество одновременных скачиваний, чтобы снизить нагрузку на Mac. На выбор — 1, 5, 10 или 15 загрузок.</li>
+    <li>При определении очерёдности приложение учитывает скорость скачивания, оставшееся время до завершения и время ожидания в очереди.</li>
+    <li>Чтобы узнать, насколько быстро могут скачиваться ожидающие загрузки, приложение ненадолго запускает их сверх выбранного количества.</li>
+    <li>Загрузки, которым осталось совсем немного до завершения, получают возможность закончить скачивание без лишних остановок.</li>
+    <li>Чтобы медленные загрузки не оставались в очереди слишком долго, при распределении свободных мест учитывается и время ожидания.</li>
+    <li>Если вы ограничили скорость скачивания или изменили режим производительности, автоматическое управление очередью учитывает новые условия при сравнении загрузок.</li>
+    <li>После перезапуска приложения очередь сохраняется — заново распределять загрузки не придётся.</li>
+    <li>Загрузки в очереди отмечены статусом «Ожидает…». Когда Shatl проверяет скорость ожидающей загрузки, на значке статуса появляется лупа.</li>
+  </ul>
+
+  <h2>Скорость скачивания и раздачи</h2>
+  <ul>
+    <li>Чтобы оставить достаточно скорости для видеозвонков, просмотра фильмов и других задач, теперь можно независимо ограничивать скорость скачивания и раздачи. Доступны значения 2, 5, 10 и 15 МБ/с.</li>
+    <li>Выбранные ограничения сохраняются при переключении между режимами Halo, Orbit и Nova. Повторно настраивать их при смене режима не придётся.</li>
+    <li>Следить за общей скоростью скачивания и раздачи теперь можно, не открывая главное окно. Выведите показатели на иконку приложения в Dock или в строку меню macOS.</li>
+    <li>Из строки меню можно быстро запустить или остановить все загрузки, открыть главное окно, перейти в Настройки или завершить работу приложения.</li>
+    <li>Различать скорость скачивания по значку и цвету стало проще. Теперь уровней четыре — от черепахи до зайца. Чем выше скорость, тем горячее оттенок — от золотистого до красного. Узнать, какой скорости соответствует каждый значок и цвет, можно в разделе «Отображение».</li>
+  </ul>
+
+  <h2>Последовательное скачивание</h2>
+  <ul>
+    <li>Теперь можно отдавать предпочтение частям файла, расположенным ближе к его началу. Это может помочь начать просмотр видео ещё до завершения скачивания, если формат файла и проигрыватель это поддерживают.</li>
+    <li>Если раздача содержит один файл, при последовательном скачивании его можно открыть прямо из карточки, не разыскивая в Finder.</li>
+    <li>Последовательное скачивание можно включить для всех новых загрузок или выбрать при добавлении конкретной. После перезапуска приложения выбор сохранится.</li>
+  </ul>
+
+  <h2>Добавление загрузок</h2>
+  <ul>
+    <li>В окне добавления стало проще ориентироваться. Выбор папки и названия загрузки собраны в одной группе, а всё, что касается её поведения, — в другой.</li>
+    <li>Дополнительные индикаторы обращают внимание на настройки, которые могут привести к удалению исходного .torrent-файла или карточки загрузки. Узнать о последствиях можно ещё до начала скачивания.</li>
+    <li>Если вы добавляете несколько загрузок в одну папку, достаточно выбрать её и нажать «Сделать по умолчанию». Выбранная папка применится ко всем оставшимся загрузкам в этом окне.</li>
+    <li>При проверке свободного места теперь учитываются и загрузки, которые ждут своей очереди на том же диске. О возможной нехватке места можно узнать ещё до начала скачивания.</li>
+    <li>После ввода псевдонима достаточно нажать Return, чтобы начать скачивание, не переключаясь с клавиатуры на мышь.</li>
+    <li>При перетаскивании нескольких файлов или magnet-ссылок сохраняется их исходный порядок. Повторяющиеся элементы пропускаются.</li>
+    <li>Если при закрытии окна добавления или выходе из приложения удалось сохранить только часть загрузок, остальные останутся в окне вместе с выбранными файлами и настройками. Начинать добавление заново не придётся.</li>
+    <li>Улучшена работа с magnet-ссылками на торренты формата BitTorrent v2. Подготовленные загрузки можно сохранить в список и продолжить после перезапуска приложения.</li>
+    <li>Если в magnet-ссылке указаны адреса участников раздачи, приложение использует их и при повторном запуске загрузки. Это может помочь найти участников редких раздач.</li>
+  </ul>
+
+  <h2>Список загрузок</h2>
+  <ul>
+    <li>Внизу главного окна появилась панель состояния. Она напомнит об ограничениях скорости, запрете автоматического перехода в сон и автоматическом выходе. Нажмите на индикатор, чтобы узнать, какая настройка действует и на что она влияет.</li>
+    <li>Переработана прокрутка списка. Теперь уже при шести активных загрузках частота обновления чисел в карточках подстраивается под скорость прокрутки, чтобы список лучше откликался на ваши действия.</li>
+    <li>После остановки прокрутки карточки постепенно получают актуальные значения. Карточки за пределами видимой области обновляются без анимации, снижая нагрузку на Mac.</li>
+    <li>Прогноз оставшегося времени стал стабильнее. Кратковременные колебания скорости реже приводят к резким изменениям прогноза.</li>
+    <li>Обновлены полоса прогресса и оформление статусов. Процент на значке статуса и заполнение полосы теперь согласованы между собой.</li>
+    <li>Кнопки на карточках с ошибками подстраиваются под ширину окна, чтобы даже в узком окне оставались доступны все действия.</li>
+    <li>Уменьшены смещения списка при удалении последних карточек, появлении и исчезновении общих скоростей и панели состояния.</li>
+    <li>При выполнении групповых команд учитываются изменения, произошедшие с каждой загрузкой. Например, если одна из выбранных загрузок успела завершиться, команда остановки соседних загрузок не запустит её раздачу.</li>
+  </ul>
+
+  <h2>Сохранение и восстановление загрузок</h2>
+  <ul>
+    <li>Улучшено сохранение прогресса при остановке. После перезапуска приложения остановленные загрузки остаются остановленными и ждут вашей команды.</li>
+    <li>При запуске приложения остановленные загрузки и завершённые загрузки без раздачи восстанавливаются из сохранённого списка без подключения к участникам раздачи. Это снижает нагрузку при открытии большого списка.</li>
+    <li>Улучшено сохранение сведений о завершённых загрузках, которые продолжают раздаваться. Это помогает избежать лишних проверок файлов после перезапуска.</li>
+    <li>При восстановлении раздачи проверка уже скачанных файлов не занимает место в очереди. Пока идёт проверка, другие загрузки могут продолжать скачивание.</li>
+    <li>При смене папки приложение проверяет находящиеся в ней файлы, чтобы корректно определить, сколько данных осталось скачать.</li>
+    <li>Если ранее выбранная папка была заменена другой с таким же названием, приложение может попросить выбрать её повторно. Это помогает избежать записи файлов в нежелательное место.</li>
+    <li>При отключении внешнего накопителя сообщения об ошибках помогают понять, недоступна конкретная папка или сам накопитель.</li>
+    <li>Если для сохранения списка загрузок не хватает места, приложение подскажет, на каком диске его нужно освободить.</li>
+    <li>Если не удалось убедиться, что изменения сохранились, можно повторно проверить состояние списка. Уже выполненные действия при этом не дублируются.</li>
+    <li>Исправлены случаи, когда .torrent-файлы, открытые через Finder во время перезапуска приложения, приходилось открывать повторно.</li>
+  </ul>
+
+  <h2>Удаление загрузок и файлов</h2>
+  <ul>
+    <li>При удалении загрузки вместе с файлами приложение проверяет, нужны ли они другим загрузкам. Общие файлы остаются на диске.</li>
+    <li>Улучшена защита посторонних файлов, находящихся в папке загрузки, в том числе при удалении нескольких загрузок одновременно.</li>
+    <li>Перед безвозвратным удалением файлов появляется отдельное предупреждение. Случайное нажатие Return отменит удаление. Отменить его можно и клавишей Escape.</li>
+    <li>Если удалить удалось только часть файлов, приложение объяснит, что могло остаться на диске и почему.</li>
+    <li>Улучшена очистка опустевших папок. Папки, в которых остались только служебные файлы Finder, больше не придётся удалять вручную.</li>
+    <li>Автоматическое удаление исходных .torrent-файлов учитывает, нужны ли они другим загрузкам.</li>
+    <li>Если удалить исходный .torrent-файл не удалось, приложение объяснит причину и подскажет, как поступить. Добавленная загрузка при этом останется в списке.</li>
+    <li>Если при удалении возникло несколько ошибок, каждое предупреждение можно прочитать отдельно. Автоматический выход также дождётся, пока вы ознакомитесь с предупреждениями.</li>
+  </ul>
+
+  <h2>Оформление и интерфейс</h2>
+  <ul>
+    <li>Обновлена иконка Shatl.</li>
+    <li>Переработаны логомарка и вордмарка приложения. Теперь в их основе лежит шрифт Square Bot Sans.</li>
+    <li>У вордмарки появилась новая анимация. По буквам периодически проходит волна, меняющая их ширину, толщину и цвет.</li>
+    <li>В логомарке теперь плавно меняются очертания буквы «a» и звезды.</li>
+    <li>Обновлены спидометры режимов производительности Halo, Orbit и Nova.</li>
+    <li>Информационные подсказки приведены к единому оформлению. Узнать назначение настройки и последствия её включения можно прямо рядом с ней.</li>
+    <li>Обновлено первое знакомство с приложением. Оно стало короче и получило новую приветственную иллюстрацию.</li>
+    <li>Исправлено отображение некоторых значков на macOS 26.</li>
+    <li>При настройке ограничений скорости VoiceOver теперь озвучивает выбранное значение вместе с единицами измерения.</li>
+    <li>Уточнены сообщения об ошибках, подсказки и уведомления на всех семи языках, чтобы в разных ситуациях было проще понять, что произошло и как поступить.</li>
+  </ul>
+
+  <h2>Конфиденциальность и поддержка проекта</h2>
+  <ul>
+    <li><strong>Статистика запусков больше не собирается.</strong> Благодаря вашей поддержке стало понятно, что Shatl нашёл своих пользователей. Если вы разрешали отправку статистики, большое вам спасибо!</li>
+    <li>При обновлении приложение самостоятельно очищает прежние настройки статистики и сохранённые на Mac данные об отправке отчётов.</li>
+    <li>При первом запуске после обновления появится короткое сообщение о том, как устроен обмен файлами между участниками раздачи.</li>
+    <li>В разделе «О программе» появилась возможность поддержать автора и дальнейшее развитие Shatl.</li>
+  </ul>
+</div>
+</body>
+</html>
