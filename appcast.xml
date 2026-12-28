@@ -12,11 +12,11 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
             <sparkle:shortVersionString>1.0.7</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <sparkle:releaseNotesLink sparkle:edSignature="YfcwnhkWuz4FwjsyfepLgtTqS8vaK3CX26HVycozQ7VOe5HsSzBph0zwk6LZPPBkccCmHGblgvOpkMcxI4JEBg==" sparkle:length="2654">https://mamontov-design.github.io/shatl-updates/release-notes/Shatl-1.0.7-9.html</sparkle:releaseNotesLink>
+            <sparkle:releaseNotesLink sparkle:edSignature="LM9Sd8xngIWnj35goJOyE75wN/QZ3pgjWguxs8wu+2ZrfyuFoz55uG02qPW3qa8GTV7YRW11bM4IpcXFc/hZCA==" sparkle:length="39462">https://mamontov-design.github.io/shatl-updates/release-notes/Shatl-1.0.7-9-full.html</sparkle:releaseNotesLink>
             <enclosure url="https://github.com/mamontov-design/shatl-updates/releases/download/v1.0.7-build.9/Shatl-1.0.7-9.zip" length="19819013" type="application/octet-stream" sparkle:edSignature="JAYZSyvKnbQ7tUKvYISmh5ij7X8VkjzWr3c9aTI1wfSGQ8G/zoFEp/BFgUaT3uCCqp92oNQ2Z7KuNyUao5TvCQ=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: +kKuNInwF+9iMSaAPp6OTanw0ifgBGEhKkPFUZOOEEn4BDg1eVEbaKRGfyXyrjQQ+aFTAJl6xBBdMDyF4QQDAA==
-length: 1565
+edSignature: 52M/XVvXHwTpfO+a0nzaqIZuq19v8DzLGHxqFmw0GJ1fiJVgmtWNiJFosIMBgujryWdWiyB4npqH0mLw3+PbAQ==
+length: 1571
 -->
